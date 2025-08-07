@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dairy1/static/css/main.e6c13ad2.css",
+    "main.js": "/dairy1/static/js/main.2be9b5d6.js",
+    "static/js/453.bd05ac7f.chunk.js": "/dairy1/static/js/453.bd05ac7f.chunk.js",
+    "index.html": "/dairy1/index.html",
+    "main.e6c13ad2.css.map": "/dairy1/static/css/main.e6c13ad2.css.map",
+    "main.2be9b5d6.js.map": "/dairy1/static/js/main.2be9b5d6.js.map",
+    "453.bd05ac7f.chunk.js.map": "/dairy1/static/js/453.bd05ac7f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.2be9b5d6.js"
+  ]
+}
